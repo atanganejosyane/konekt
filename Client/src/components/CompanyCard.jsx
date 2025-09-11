@@ -1,14 +1,11 @@
 import React from "react";
-import { useNavigate } from "react-router-dom";
 
-const CompanyCard = ({ company }) => {
-  const navigate = useNavigate();
-
+const CompanyCard = ({ company, onClick }) => {
   return (
     <div
       className="group rounded-xl overflow-hidden shadow-lg hover:-translate-y-1 
       transition-all duration-500 cursor-pointer bg-white"
-      onClick={() => navigate(`/Complaints/${company.name.toLowerCase()}`)} // 👈 navigate with name
+      onClick={() => onClick(company)} // 🔥 pass company back to parent
     >
       {/* Logo Section */}
       <div className="relative h-48 overflow-hidden flex items-center justify-center bg-gray-50">

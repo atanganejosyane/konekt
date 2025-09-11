@@ -82,41 +82,109 @@ export const menuLinks = [
   { name: "Complaints", path: "/Complaints" },
 ];
 
-// Companies list
+// Companies list with enriched details
 export const companies = [
   {
     name: 'Orange',
     slug: 'orange',
     logo: orange_logo,
     description: 'Orange S.A. – a French multinational telecommunications corporation operating mobile, internet, and banking services in many countries.',
+    about: 'Orange Cameroon is a major player in the telecommunications sector in Cameroon. With a strong focus on innovation, the company offers mobile, landline, high-speed internet, and Orange Money services to millions of customers across the country.',
+    contact: {
+      website: 'https://www.orange.cm',
+      headquarters: 'Boulevard de la Liberté, Akwa, Douala, Cameroon',
+      customerService: '8900 (Orange customers)',
+      otherNetworks: '699 900 555',
+      email: 'supportclients.orangemoney@orange.com',
+    },
+    commonIssues: [
+      'Billing Issues',
+      'Service Interruption',
+      'Customer Support',
+      'Other'
+    ]
   },
   {
     name: 'MTN',
     slug: 'mtn',
     logo: mtn_logo,
     description: 'MTN Group Limited – a South Africa–based multinational mobile telecommunications company with operations across Africa and the Middle East.',
+    about: 'MTN Cameroon is one of the largest telecom operators in the country, covering over 97% of the population. The company provides mobile, internet, and MTN Mobile Money services, and is a key investor in digital inclusion across Cameroon.',
+    contact: {
+      website: 'https://www.mtn.cm',
+      headquarters: '360, Rue Drouot, Akwa, Douala',
+      customerService: '8787',
+      businessLines: '8403 / 8404',
+      email: 'careline.cm@mtn.com',
+      whatsapp: '+237 683 00 8787',
+    },
+    commonIssues: [
+      'Data Disappearance',
+      'Network Coverage',
+      'Mobile Money Issues',
+      'Customer Support'
+    ]
   },
   {
     name: 'Camtel',
     slug: 'camtel',
     logo: camtel_logo,
     description: 'Cameroon Telecommunications (Camtel) – the national telecommunications operator of Cameroon, providing landline, mobile, and internet services.',
+    about: 'Camtel (Cameroon Telecommunications) is the national operator offering landline, mobile, and internet services. It manages the country’s fiber optic backbone and plays a central role in Cameroon’s digital infrastructure.',
+    contact: {
+      website: 'https://www.camtel.cm',
+      headquarters: 'Rue de la Poste, Yaoundé, Cameroon',
+      customerService: '8010',
+      email: 'info@camtel.cm',
+    },
+    commonIssues: [
+      'Internet Downtime',
+      'Billing Issues',
+      'Customer Service',
+      'Network Coverage'
+    ]
   },
   {
     name: 'Eneo',
     slug: 'eneo',
     logo: eneo_cameroon_logo,
     description: 'Eneo Cameroon S.A. – the national electricity company of Cameroon, responsible for power production, transmission, and distribution.',
+    about: 'Eneo Cameroon is responsible for the production, transmission, and distribution of electricity across Cameroon. It serves millions of households and businesses and plays a key role in the country’s energy sector.',
+    contact: {
+      website: 'https://www.eneo.cm',
+      headquarters: 'Douala, Cameroon',
+      customerService: '8010',
+      email: 'customer.service@eneo.cm',
+    },
+    commonIssues: [
+      'High Bill',
+      'Power Outage',
+      'Meter Issues',
+      'Customer Support'
+    ]
   },
   {
     name: 'Canal Plus',
     slug: 'canal-plus',
     logo: canal_logo,
     description: 'Canal+ Group – a French television channel and media company providing pay-TV, films, and sports broadcasting services across Africa and Europe.',
+    about: 'Canal+ is a leading pay-TV and media company providing digital television, films, and sports content across Africa and Europe. In Cameroon, Canal+ offers satellite TV packages and on-demand services.',
+    contact: {
+      website: 'https://www.canalplus-afrique.com',
+      headquarters: 'Douala, Cameroon',
+      customerService: '8710',
+      email: 'support@canalplus.cm',
+    },
+    commonIssues: [
+      'Subscription Renewal',
+      'Decoder Issues',
+      'Payment Problems',
+      'Channel Access'
+    ]
   },
 ];
 
-// Complain  list
+// Complaints list
 export const complaintsHistory = [
   {
     id: "CMP-001",
